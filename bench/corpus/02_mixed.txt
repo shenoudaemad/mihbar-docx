@@ -1,0 +1,3 @@
+يعمل محرك mihbar على ملفات DOCX القياسية ويخرج ملف PDF نصي قابل للبحث. اسم الملف هو report-2026.docx وحجمه 1.4 MB، وقد استغرق تحويله 320 ms.
+اختبر الفريق الإصدار v0.1.0 على Linux ثم على Windows 11، وكانت النتيجة مقبولة في الحالتين.
+The engine also handles English sentences inside Arabic paragraphs, including numbers such as 4096 and 3.14.

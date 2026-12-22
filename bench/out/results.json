@@ -1,0 +1,405 @@
+{
+  "results": [
+    {
+      "doc": "01_paragraph",
+      "ref_words": 63,
+      "mihbar": {
+        "ref_words": 63,
+        "out_words": 63,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "order": 1.0,
+        "chars": 1.0,
+        "marks": 1.0,
+        "missing": [],
+        "ms": 243.6,
+        "pages": 1,
+        "bytes": 25332
+      },
+      "libreoffice": {
+        "ref_words": 63,
+        "out_words": 95,
+        "precision": 0.3368,
+        "recall": 0.5079,
+        "f1": 0.4051,
+        "order": 0.4921,
+        "chars": 1.0,
+        "marks": 0.4051,
+        "missing": [
+          "العربية",
+          "أصعب",
+          "مشكلات",
+          "هندسة",
+          "البرمجيات",
+          "المنطقة",
+          "الحرف",
+          "يتصل",
+          "بجيرانه",
+          "شكله",
+          "بحسب",
+          "موضعه"
+        ],
+        "ms": 1224.1,
+        "pages": 1,
+        "bytes": 23085
+      }
+    },
+    {
+      "doc": "02_mixed",
+      "ref_words": 62,
+      "mihbar": {
+        "ref_words": 62,
+        "out_words": 62,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "order": 0.871,
+        "chars": 0.9081,
+        "marks": 1.0,
+        "missing": [],
+        "ms": 250.7,
+        "pages": 1,
+        "bytes": 28578
+      },
+      "libreoffice": {
+        "ref_words": 62,
+        "out_words": 73,
+        "precision": 0.7123,
+        "recall": 0.8387,
+        "f1": 0.7704,
+        "order": 0.7903,
+        "chars": 0.9853,
+        "marks": 0.7704,
+        "missing": [
+          "يعمل",
+          "محرك",
+          "ملفات",
+          "القياسية",
+          "ويخرج",
+          "نصي",
+          "قابل",
+          "اسم",
+          "الملف",
+          "هو"
+        ],
+        "ms": 1225.9,
+        "pages": 1,
+        "bytes": 26205
+      }
+    },
+    {
+      "doc": "03_numbers",
+      "ref_words": 57,
+      "mihbar": {
+        "ref_words": 57,
+        "out_words": 58,
+        "precision": 0.9655,
+        "recall": 0.9825,
+        "f1": 0.9739,
+        "order": 0.9298,
+        "chars": 0.9641,
+        "marks": 0.9739,
+        "missing": [
+          "و12"
+        ],
+        "ms": 189.0,
+        "pages": 1,
+        "bytes": 25981
+      },
+      "libreoffice": {
+        "ref_words": 57,
+        "out_words": 60,
+        "precision": 0.9333,
+        "recall": 0.9825,
+        "f1": 0.9573,
+        "order": 0.8947,
+        "chars": 0.942,
+        "marks": 0.9573,
+        "missing": [
+          "و12"
+        ],
+        "ms": 1172.2,
+        "pages": 1,
+        "bytes": 23469
+      }
+    },
+    {
+      "doc": "04_tashkeel",
+      "ref_words": 29,
+      "mihbar": {
+        "ref_words": 29,
+        "out_words": 69,
+        "precision": 0.0725,
+        "recall": 0.1724,
+        "f1": 0.102,
+        "order": 0.1034,
+        "chars": 0.5333,
+        "marks": 0.102,
+        "missing": [
+          "وقال",
+          "الشاعر",
+          "ليت",
+          "الشباب",
+          "يعود",
+          "فأخبره",
+          "فعل",
+          "المشيب",
+          "وقد",
+          "صدق",
+          "كل",
+          "حرف"
+        ],
+        "ms": 169.8,
+        "pages": 1,
+        "bytes": 19041
+      },
+      "libreoffice": {
+        "ref_words": 29,
+        "out_words": 70,
+        "precision": 0.0857,
+        "recall": 0.2069,
+        "f1": 0.1212,
+        "order": 0.1034,
+        "chars": 0.4917,
+        "marks": 0.1212,
+        "missing": [
+          "وقال",
+          "الشاعر",
+          "ليت",
+          "الشباب",
+          "يعود",
+          "فأخبره",
+          "فعل",
+          "المشيب",
+          "وقد",
+          "صدق",
+          "كل",
+          "حرف"
+        ],
+        "ms": 1108.1,
+        "pages": 1,
+        "bytes": 13809
+      }
+    },
+    {
+      "doc": "05_table",
+      "ref_words": 35,
+      "mihbar": {
+        "ref_words": 35,
+        "out_words": 35,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "order": 1.0,
+        "chars": 1.0,
+        "marks": 1.0,
+        "missing": [],
+        "ms": 214.9,
+        "pages": 1,
+        "bytes": 30015
+      },
+      "libreoffice": {
+        "ref_words": 35,
+        "out_words": 35,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "order": 1.0,
+        "chars": 1.0,
+        "marks": 1.0,
+        "missing": [],
+        "ms": 1195.7,
+        "pages": 1,
+        "bytes": 26961
+      }
+    },
+    {
+      "doc": "06_list",
+      "ref_words": 59,
+      "mihbar": {
+        "ref_words": 59,
+        "out_words": 62,
+        "precision": 0.9516,
+        "recall": 1.0,
+        "f1": 0.9752,
+        "order": 1.0,
+        "chars": 0.9945,
+        "marks": 0.9752,
+        "missing": [],
+        "ms": 269.6,
+        "pages": 1,
+        "bytes": 27759
+      },
+      "libreoffice": {
+        "ref_words": 59,
+        "out_words": 62,
+        "precision": 0.9516,
+        "recall": 1.0,
+        "f1": 0.9752,
+        "order": 1.0,
+        "chars": 0.9945,
+        "marks": 0.9752,
+        "missing": [],
+        "ms": 1221.3,
+        "pages": 1,
+        "bytes": 25045
+      }
+    },
+    {
+      "doc": "07_multi",
+      "ref_words": 75,
+      "mihbar": {
+        "ref_words": 75,
+        "out_words": 75,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "order": 1.0,
+        "chars": 1.0,
+        "marks": 1.0,
+        "missing": [],
+        "ms": 263.4,
+        "pages": 1,
+        "bytes": 35158
+      },
+      "libreoffice": {
+        "ref_words": 75,
+        "out_words": 94,
+        "precision": 0.5957,
+        "recall": 0.7467,
+        "f1": 0.6627,
+        "order": 0.7467,
+        "chars": 1.0,
+        "marks": 0.6627,
+        "missing": [
+          "نظرة",
+          "سريعة",
+          "طريقة",
+          "تحويل",
+          "مستند",
+          "مع",
+          "الحفاظ",
+          "الشكل",
+          "الصحيح",
+          "الناتج",
+          "فهو",
+          "يوضح"
+        ],
+        "ms": 1231.3,
+        "pages": 1,
+        "bytes": 32548
+      }
+    },
+    {
+      "doc": "08_punctuation",
+      "ref_words": 35,
+      "mihbar": {
+        "ref_words": 35,
+        "out_words": 35,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "order": 1.0,
+        "chars": 1.0,
+        "marks": 1.0,
+        "missing": [],
+        "ms": 249.7,
+        "pages": 1,
+        "bytes": 26915
+      },
+      "libreoffice": {
+        "ref_words": 35,
+        "out_words": 35,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "order": 1.0,
+        "chars": 1.0,
+        "marks": 1.0,
+        "missing": [],
+        "ms": 1215.8,
+        "pages": 1,
+        "bytes": 24084
+      }
+    },
+    {
+      "doc": "09_wrap",
+      "ref_words": 102,
+      "mihbar": {
+        "ref_words": 102,
+        "out_words": 102,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "order": 1.0,
+        "chars": 1.0,
+        "marks": 1.0,
+        "missing": [],
+        "ms": 233.4,
+        "pages": 1,
+        "bytes": 18237
+      },
+      "libreoffice": {
+        "ref_words": 102,
+        "out_words": 136,
+        "precision": 0.5074,
+        "recall": 0.6765,
+        "f1": 0.5798,
+        "order": 0.6667,
+        "chars": 1.0,
+        "marks": 0.5798,
+        "missing": [
+          "السطور",
+          "يجوز",
+          "قطع",
+          "الكلمة",
+          "العربية",
+          "منتصفها",
+          "سبب",
+          "ايضا",
+          "ترك",
+          "مسافة",
+          "زائدة",
+          "وعندما"
+        ],
+        "ms": 1168.0,
+        "pages": 1,
+        "bytes": 16233
+      }
+    },
+    {
+      "doc": "10_report",
+      "ref_words": 78,
+      "mihbar": {
+        "ref_words": 78,
+        "out_words": 78,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "order": 1.0,
+        "chars": 1.0,
+        "marks": 1.0,
+        "missing": [],
+        "ms": 235.9,
+        "pages": 1,
+        "bytes": 33026
+      },
+      "libreoffice": {
+        "ref_words": 78,
+        "out_words": 78,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "order": 0.9872,
+        "chars": 0.9947,
+        "marks": 1.0,
+        "missing": [],
+        "ms": 1149.9,
+        "pages": 1,
+        "bytes": 30314
+      }
+    }
+  ],
+  "generated": "2026-12-22T18:51:17"
+}
